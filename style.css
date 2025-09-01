@@ -1,0 +1,35 @@
+:root{
+  --bg:#f7f8fb;
+  --card:#ffffff;
+  --primary:#0b76d1;
+  --text:#112;
+  --muted:#556;
+  --radius:8px;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Segoe UI, Roboto, "Helvetica Neue", Arial, sans-serif;color:var(--text);background:var(--bg);}
+.container{max-width:1000px;margin:0 auto;padding:24px}
+.site-header{background:linear-gradient(90deg,#fff 0%,#f1f7ff 100%);box-shadow:0 2px 6px rgba(16,24,40,0.05)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:18px 24px}
+.site-title{margin:0;font-size:1.4rem}
+.tagline{margin:4px 0 0;color:var(--muted);font-size:0.95rem}
+.nav{list-style:none;margin:0;padding:0;display:flex;gap:12px}
+.nav a{text-decoration:none;color:var(--muted);padding:6px 8px;border-radius:6px}
+.nav a:hover{background:rgba(11,118,209,0.08);color:var(--primary)}
+.card{background:var(--card);border-radius:var(--radius);padding:18px;margin:18px 0;box-shadow:0 1px 3px rgba(16,24,40,0.04)}
+.projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.project{display:flex;flex-direction:column;gap:8px}
+.thumb{background:linear-gradient(135deg,#eef6ff,#fff);height:90px;border-radius:6px;display:flex;align-items:center;justify-content:center;color:var(--primary);font-weight:600}
+.btn{display:inline-block;padding:8px 12px;background:var(--primary);color:#fff;border-radius:6px;text-decoration:none;border:none;cursor:pointer}
+.skills-list{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:8px 0 0;list-style:none}
+.skills-list li{background:#eef6ff;padding:6px 10px;border-radius:999px;color:var(--primary)}
+.site-footer{padding:18px 0;text-align:center;color:var(--muted)}
+input,textarea{width:100%;padding:8px;border:1px solid #e6e9ef;border-radius:6px;margin:6px 0 12px}
+button.btn{border:none}
+
+/* Responsive */
+@media (max-width:900px){.projects-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){
+  .header-inner{flex-direction:column;align-items:flex-start;gap:12px}
+  .projects-grid{grid-template-columns:1fr}
+}

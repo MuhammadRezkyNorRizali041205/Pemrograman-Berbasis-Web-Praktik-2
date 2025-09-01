@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portofolio — Nama Anda</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <h1 class="site-title">Nama Anda</h1>
+        <p class="tagline">Web Developer • UI/UX • Pemrograman Berbasis Web</p>
+      </div>
+      <nav>
+        <ul class="nav">
+          <li><a href="#about">Tentang</a></li>
+          <li><a href="#projects">Proyek</a></li>
+          <li><a href="#skills">Keahlian</a></li>
+          <li><a href="#contact">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="card">
+      <h2>Tentang Saya</h2>
+      <p>Saya seorang pengembang web yang fokus pada pembuatan aplikasi dan antarmuka yang responsif dan mudah digunakan. Saya tertarik pada HTML, CSS, dan JavaScript.</p>
+    </section>
+
+    <section id="projects" class="card">
+      <h2>Proyek</h2>
+      <div class="projects-grid">
+        <article class="project">
+          <div class="thumb">Project 1</div>
+          <h3>Website Company Profile</h3>
+          <p>Situs statis untuk company profile dengan desain responsif.</p>
+          <a class="btn" href="#">Lihat</a>
+        </article>
+
+        <article class="project">
+          <div class="thumb">Project 2</div>
+          <h3>Aplikasi To-Do</h3>
+          <p>Aplikasi manajemen tugas menggunakan vanilla JavaScript dan localStorage.</p>
+          <a class="btn" href="#">Lihat</a>
+        </article>
+
+        <article class="project">
+          <div class="thumb">Project 3</div>
+          <h3>Portofolio Interaktif</h3>
+          <p>Portofolio pribadi dengan animasi ringan dan transisi halus.</p>
+          <a class="btn" href="#">Lihat</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="card">
+      <h2>Keahlian</h2>
+      <ul class="skills-list">
+        <li>HTML5 & CSS3</li>
+        <li>JavaScript (ES6+)</li>
+        <li>Responsive Design</li>
+        <li>Version Control (Git)</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Kontak</h2>
+      <p>Form demo — tidak mengirim data ke server.</p>
+      <form id="contactForm">
+        <label for="name">Nama</label>
+        <input id="name" name="name" type="text" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="message">Pesan</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button class="btn" type="submit">Kirim</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Nama Anda — Semua hak cipta.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
